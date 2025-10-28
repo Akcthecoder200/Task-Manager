@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Interactive Task Manager</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Task Manager</h1>
+        <div class="controls">
+          <button id="themeToggle" aria-pressed="false">🌙 Dark</button>
+        </div>
+      </header>
+
+      <section class="add-task">
+        <form id="taskForm">
+          <input
+            id="taskInput"
+            type="text"
+            placeholder="Add a new task"
+            aria-label="Task description"
+            autocomplete="off"
+          />
+          <button type="submit">Add</button>
+        </form>
+        <small id="feedback" class="feedback" aria-live="polite"></small>
+      </section>
+
+      <section class="stats">
+        <span id="total">Total: 0</span>
+        <span id="completed">Completed: 0</span>
+      </section>
+
+      <ul id="taskList" class="task-list" aria-live="polite"></ul>
+
+      <footer class="footer">
+        <p>
+          Built with vanilla JavaScript — Add, delete, and mark tasks complete.
+          Data saved to localStorage.
+        </p>
+      </footer>
+    </main>
+    <script src="script.js" defer></script>
+  </body>
+</html>
